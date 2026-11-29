@@ -10,15 +10,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Luca-Tabaka/Back-End---Node-JS---ProyectoFinal---TabakaLuca.git"
+    "url": "git+https://github.com/Luca-Tabaka/Back-End-Node-JS-ProyectoFinal-TabakaLuca.git"
   },
   "keywords": [],
   "author": "Luca Tabaka",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Luca-Tabaka/Back-End---Node-JS---ProyectoFinal---TabakaLuca/issues"
+    "url": "https://github.com/Luca-Tabaka/Back-End-Node-JS-ProyectoFinal-TabakaLuca/issues"
   },
-  "homepage": "https://github.com/Luca-Tabaka/Back-End---Node-JS---ProyectoFinal---TabakaLuca#readme",
+  "homepage": "https://github.com/Luca-Tabaka/Back-End-Node-JS-ProyectoFinal-TabakaLuca#readme",
   "dependencies": {
     "body-parser": "^2.4.0",
     "cors": "^2.8.6",
