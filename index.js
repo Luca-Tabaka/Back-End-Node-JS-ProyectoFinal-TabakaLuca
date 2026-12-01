@@ -2,6 +2,7 @@ import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 import bodyParser from 'body-parser';
+import productsRouter from './src/routes/products.routes.js';
 
 
 const app = express();
@@ -13,7 +14,7 @@ app.get('/', (req, res) => {
   res.json({ message: 'API de Bebidas funcionando!' });
 });
 
-// app.use('/api/products', productRouter);
+app.use('/api/products', productsRouter);
 // app.use('/auth', authRouter);
 
 app.use((req, res) => {
