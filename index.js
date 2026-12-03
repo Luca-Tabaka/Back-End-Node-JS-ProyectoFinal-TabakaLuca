@@ -3,7 +3,7 @@ import express from 'express';
 import cors from 'cors';
 import bodyParser from 'body-parser';
 import productsRouter from './src/routes/products.routes.js';
-
+import authRouter from './src/routes/auth.routes.js';
 
 const app = express();
 
@@ -15,7 +15,7 @@ app.get('/', (req, res) => {
 });
 
 app.use('/api/products', productsRouter);
-// app.use('/auth', authRouter);
+app.use('/auth', authRouter);
 
 app.use((req, res) => {
   res.status(404).json({ error: 'Ruta no encontrada' });
