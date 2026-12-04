@@ -217,5 +217,4 @@ En las rutas protegidas, si no se envía el token responde `401`, y si el token 
 | `subcategory` | string | obligatorio              |
 | `stock`       | number | entero mayor o igual a 0 |
 
-El `id` lo genera Firestore automáticament
 
